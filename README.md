@@ -1,8 +1,6 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
 | **Name:RENITA IREEN G | | **Reg. No.:*212225220083* | |
-|---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
 
 ---
 
